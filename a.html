@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./a.css" rel="stylesheet">
+    <title>todolist-kjw</title>
+</head>
+
+<body>
+    <div class="ToDo-container">
+        <h1 class="title">To Do List</h1>
+        <hr class="title-line" />
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="어떤 계획이 있나요?" />
+            <button type="submit" id="submit-btn">Add</button>
+        </form>
+        <ul id="todo-list"></ul>
+    </div>
+    <!-- template로 옮기기 -->
+    <template id="todo-template">
+        <li class="todo-item">
+            <input type="checkbox" class="item-checkbox">
+            <span class="item-title"></span>
+            <button class="delete-btn">Delete</button>
+        </li>
+    </template>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>

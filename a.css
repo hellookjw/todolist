@@ -1,0 +1,132 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+  margin: 0;              /* 기본 여백 제거 */
+  height: 100vh;          /* 화면 전체 높이 */
+
+  display: flex;          /* flex 사용 */
+  justify-content: center;/* 가로 가운데 */
+  align-items: center;    /* 세로 가운데 */
+}
+
+.title{
+    text-align: center;
+    margin: 20px;
+    font-size: 40px;
+    font-weight: bold;
+
+}
+.title-line {
+  border: none;
+  height: 3px;
+  background-color: #ccc;
+  margin: 30px auto 20px auto;
+  width: 100%; /* 선 길이 조절 가능 */
+}
+.ToDo-container {
+  width: 80%;
+  background: rgb(241, 234, 239);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+} /*여기서 부터는 내가 생각해서 다시 짜야됨 */
+
+#todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+#todo-input {
+  flex: 1; /* 남는 공간 전부 차지 */
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+#todo-input:focus {
+  border-color: #667eea;
+}
+
+/* 버튼 */
+#submit-btn {
+  padding: 12px 16px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+#submit-btn:hover {
+  background: #5a67d8;
+}
+
+/* 리스트 */
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* 할 일 아이템 */
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.todo-item:hover {
+  background: #f3f4f6;
+}
+
+.item-title {
+  flex: 1;
+}
+
+/* 수정/삭제 버튼 */
+.edit-btn,
+.delete-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #888;
+  font-size: 13px;
+}
+
+.delete-btn:hover {
+  color: red;
+}
+
+.edit-btn:hover {
+  color: #667eea;
+}
