@@ -34,7 +34,6 @@ const createTodoItem = (itemTitle, completed = false) => {
   titleElement.textContent = itemTitle;
   checkbox.checked = completed;
 
-  // 체크박스 상태 저장
   checkbox.addEventListener('change', () => {
     const todos = getTodos().map((todo) => {
       if (todo.title === itemTitle) {
@@ -79,7 +78,7 @@ const clearTodoInput = () => {
 };
 
 const handleFormSubmit = (event) => {
-  event.preventDefault(); 
+  event.preventDefault();
 
   const inputValue = todoInput.value.trim();
 
@@ -92,7 +91,7 @@ const handleFormSubmit = (event) => {
 const initTodoApp = () => {
   todoForm.addEventListener('submit', handleFormSubmit);
   loadTodoItem();
-  clearTodoInput(); 
+  clearTodoInput();
 }
 
 document.addEventListener('DOMContentLoaded', initTodoApp);
